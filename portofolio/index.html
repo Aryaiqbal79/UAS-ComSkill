@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio pribadi - Web Developer & Frontend Developer">
+    <title>Portfolio - Web Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ============ NAVBAR ============ -->
+    <header class="navbar">
+        <nav class="navbar-container">
+            <!-- Logo/Brand -->
+            <div class="navbar-brand">
+                <span class="logo">Portfolio</span>
+            </div>
+
+            <!-- Menu Navigation -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Dark Mode Toggle -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+
+            <!-- Hamburger Menu (Mobile) -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text-section">
+                <h1 class="hero-greeting">Hi! Saya</h1>
+                <h2 class="hero-name">Arya Adi Muhammad Iqbal</h2>
+                <div class="typing-container">
+                    <p class="typing-text">
+                        <span id="typing">Web Developer</span>
+                        <span class="cursor"></span>
+                    </p>
+                </div>
+                <p class="hero-description">
+                    Mahasiswa Sistem Informasi Semester 3 yang passionate dalam menciptakan website modern dan responsif.
+                    Saya fokus pada clean code, user experience, dan continuous learning.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">🚀 Jelajahi Proyek</a>
+                    <a href="#contact" class="btn btn-secondary">💬 Contact Me</a>
+                </div>
+            </div>
+
+            <!-- Profile Image -->
+            <div class="hero-image-section">
+                <div class="profile-image">
+                    <img src="assets/img/profile.jpeg" alt="Foto Profil" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Saya</h2>
+
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <p class="about-intro">
+                        Saya adalah seorang <strong>mahasiswa Sistem Informasi Semester 3</strong> dengan passion tinggi dalam mengembangkan solusi web yang inovatif dan user-friendly. Dengan fondasi yang kuat dalam HTML, CSS, dan JavaScript, saya siap mengasah skill dan berkontribusi dalam dunia teknologi.
+                    </p>
+                    <p>
+                        Saya percaya bahwa setiap website harus tidak hanya berfungsi dengan baik, tetapi juga memberikan pengalaman yang menyenangkan bagi pengguna. Saya terus belajar dan mengikuti perkembangan terbaru dalam industri web development.
+                    </p>
+                </div>
+
+                <div class="about-info reveal">
+                    <div class="info-item">
+                        <span class="info-label">Nama</span>
+                        <span class="info-value">Arya Adi Muhammad Iqbal</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Email</span>
+                        <span class="info-value">aryaiqbal79@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Domisili</span>
+                        <span class="info-value">Kota Bandung, Indonesia</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Status</span>
+                        <span class="info-value">Mahasiswa Semester 3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Keahlian</h2>
+
+            <div class="skills-grid">
+                <div class="skill-item reveal">
+                    <div class="skill-header">
+                        <h3>HTML5</h3>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--progress: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item reveal">
+                    <div class="skill-header">
+                        <h3>CSS3</h3>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--progress: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item reveal">
+                    <div class="skill-header">
+                        <h3>JavaScript</h3>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--progress: 80%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item reveal">
+                    <div class="skill-header">
+                        <h3>Responsive Design</h3>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--progress: 88%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item reveal">
+                    <div class="skill-header">
+                        <h3>PHP</h3>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--progress: 75%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item reveal">
+                    <div class="skill-header">
+                        <h3>MySQL</h3>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--progress: 75%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Proyek Terbaru</h2>
+
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="assets/img/project1.png" alt="Project 1" />
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Website UMKM</h3>
+                        <p class="project-description">
+                            Website untuk UMKM lokal dengan sistem katalog produk, profil toko, dan fitur pemesanan. Dibangun menggunakan HTML5, CSS3, dan JavaScript vanilla untuk memberikan pengalaman terbaik.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="assets/img/project2.png" alt="Project 2" />
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Website Absensi Praktikum</h3>
+                        <p class="project-description">
+                            Sistem website untuk mencatat absensi mahasiswa dalam praktikum dengan fitur login, input absensi, dan laporan real-time. Dibangun menggunakan HTML5, CSS3, JavaScript, dan database.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="assets/img/project3.png" alt="Project 3" />
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Website Ucapan Selamat Ulang Tahun</h3>
+                        <p class="project-description">
+                            Website interaktif untuk mengirim ucapan selamat ulang tahun dengan fitur kartu ucapan animasi, musik, dan efek visual yang menarik. Dibangun menggunakan HTML5, CSS3, dan JavaScript vanilla.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Animation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXPERIENCE & EDUCATION SECTION ============ -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Pengalaman & Pendidikan</h2>
+
+            <div class="timeline">
+                <!-- Education Item 1 -->
+                <div class="timeline-item reveal timeline-left">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - Present</span>
+                        <h3 class="timeline-title">Sistem Informasi - Semester 3</h3>
+                        <p class="timeline-company">Universitas Kebangsaan Republik Indonesia</p>
+                        <p class="timeline-description">
+                            Sedang menempuh program S1 Sistem Informasi dengan fokus pada web development. Aktif mengikuti kuliah, praktikum, dan mengerjakan berbagai proyek akademik. Saat ini mendalami mata kuliah pemrograman web dan algoritma.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project/Experience Item 1 -->
+                <div class="timeline-item reveal timeline-right">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024</span>
+                        <h3 class="timeline-title">Proyek Website UMKM</h3>
+                        <p class="timeline-company">Tugas Kuliah - Pemrograman Web</p>
+                        <p class="timeline-description">
+                            Membuat website untuk UMKM lokal dengan fitur katalog produk, profil toko, dan sistem pemesanan menggunakan HTML5, CSS3, dan JavaScript vanilla. Proyek ini mengaplikasikan konsep pembelajaran di kelas.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project/Experience Item 2 -->
+                <div class="timeline-item reveal timeline-left">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024</span>
+                        <h3 class="timeline-title">Workshop - Web Development</h3>
+                        <p class="timeline-company">Komunitas Kampus</p>
+                        <p class="timeline-description">
+                            Mengikuti workshop web development yang diselenggarakan oleh komunitas kampus untuk memperdalam pengetahuan tentang responsive design dan best practices dalam coding.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <h3>Mari Kita Terhubung</h3>
+                    <p>
+                        Saya terbuka untuk peluang kolaborasi, magang, dan belajar bersama. Silakan hubungi saya melalui formulir di samping atau media sosial yang tersedia.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <p class="contact-label">Email</p>
+                                <p class="contact-value">aryaiqbal79@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <p class="contact-label">WhatsApp</p>
+                                <p class="contact-value">+62 878 2599 5701</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <p class="contact-label">Lokasi</p>
+                                <p class="contact-value">Kota Bandung, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <div class="social-links">
+                        <a href="https://github.com/Aryaiqbal79" aria-label="GitHub" class="social-link">GitHub</a>
+                        <a href="https://www.linkedin.com/in/arya-adi-muhammad-iqbal-4708a935a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn" class="social-link">LinkedIn</a>
+                        <a href="https://www.facebook.com/arya.a.iqbal/" aria-label="Facebook" class="social-link">Facebook</a>
+                        <a href="https://www.instagram.com/aryafartsfr?igsh=MXhyc2lhemdub2p5" aria-label="Instagram" class="social-link">Instagram</a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            placeholder="Masukkan nama Anda"
+                            required
+                        >
+                        <span class="error-message"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="email@example.com"
+                            required
+                        >
+                        <span class="error-message"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            placeholder="Tulis pesan Anda di sini..."
+                            rows="5"
+                            required
+                        ></textarea>
+                        <span class="error-message"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">📤 Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Portfolio</h4>
+                <p>Mahasiswa Semester 3 yang passionate dalam menciptakan website modern dan inovatif.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Social Media</h4>
+                <div class="footer-social">
+                    <a href="https://github.com" aria-label="GitHub">GitHub</a>
+                    <a href="https://linkedin.com" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="https://facebook.com" aria-label="Facebook">Facebook</a>
+                    <a href="https://instagram.com" aria-label="Instagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Arya Adi Muhammad Iqbal. Semua hak dilindungi. | Design & Built by Me</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
